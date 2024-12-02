@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning **Cloud,CSS3**
 
-- 💬 Ask me about **HTML,CSS,Data Structures**
+- 💬 Ask me about **HTML,CSS,Data Structures and Algorithms**
 
 - 📫 How to reach me **lnharishree@gmail.com**
 
